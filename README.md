@@ -131,9 +131,4 @@ N'hésitez pas à me contacter pour toute question technique ou demande de démo
 
 **Ibrahim Ben Hadhria** — conception et développement
 
-Encadrante universitaire : Mme Nadia Hachani (ISET Bizerte)
-Encadrant technique : M. Aymen Ben Zbiba (Dynamix Services)
-
-ISET Bizerte — année universitaire 2025-2026.
-
 
